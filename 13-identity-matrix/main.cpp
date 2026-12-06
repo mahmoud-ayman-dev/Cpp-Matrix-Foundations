@@ -17,13 +17,12 @@ void FillMatrix(int matrix1[3][3], short rows, short cols) {
 }
 
 bool IsIdentityMatrix(int matrix[3][3], short rows, short cols) {
-  if (rows != cols) {
-    return false;
-  }
   for (int i = 0; i < rows; i++) {
     for (int j = 0; j < cols; j++) {
-      int expected = (i == j) ? 1 : 0;
-      if (matrix[i][j] != expected) {
+      if (i == j && matrix[i][j] != 1) {
+        return false;
+      }
+      else if (i != j && matrix[i][j] != 0) {
         return false;
       }
     }
