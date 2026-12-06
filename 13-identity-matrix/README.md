@@ -1,21 +1,20 @@
 # 13 - Identity Matrix
 
 ## Problem
-Fill a 3x3 matrix with random numbers from 1 to 100, print it, then check whether it is an identity matrix.
+Print a 3x3 matrix, then check whether it is an identity matrix.
 
 ## Approach
-- `FillMatrix` fills the matrix with random numbers using `Random(1, 100)`.
-- `IsIdentityMatrix` first checks that the matrix is square, then checks that diagonal elements are `1` and all other elements are `0`.
-- `PrintMatrix` prints the matrix with `setw(6)` so the columns line up.
+- `IsIdentityMatrix` checks each diagonal element is `1` and each off-diagonal element is `0`, returning `false` when either condition fails.
+- `PrintMatrix` displays the matrix with `setw(6)` so the columns line up.
 
-## Sample output (numbers change every run)
+## Sample output
 ```
 matrix1:
-    50    21     4
-    35    31    88
-    28    13    79
+     1     0     0
+     0     1     0
+     0     0     1
 
-no: matrix is not identity
+yes: matrix is identity
 ```
 
 ## Run
