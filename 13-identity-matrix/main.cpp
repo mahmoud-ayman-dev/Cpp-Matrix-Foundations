@@ -1,20 +1,6 @@
 #include <iostream>
 #include <iomanip>
-#include <ctime>
-#include <cstdlib>
 using namespace std;
-
-int Random(int from, int to) {
-  return rand() % (to - from + 1) + from;
-}
-
-void FillMatrix(int matrix1[3][3], short rows, short cols) {
-  for (int i = 0; i < rows; i++) {
-    for (int j = 0; j < cols; j++) {
-      matrix1[i][j] = Random(1, 100);
-    }
-  }
-}
 
 bool IsIdentityMatrix(int matrix[3][3], short rows, short cols) {
   for (int i = 0; i < rows; i++) {
@@ -40,10 +26,8 @@ void PrintMatrix(int matrix[3][3], short rows, short cols) {
 }
 
 int main() {
-  srand((unsigned)time(NULL));
-  int matrix1[3][3];
+  int matrix1[3][3] = { {1,0,0}, {0,1,0}, {0,0,1} };
 
-  FillMatrix(matrix1, 3, 3);
   cout << "\nmatrix1:\n";
   PrintMatrix(matrix1, 3, 3);
 
