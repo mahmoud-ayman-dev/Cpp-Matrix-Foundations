@@ -47,7 +47,7 @@ void PrintMatrix(int matrix[3][3], short rows, short cols) {
 }
 
 int main() {
-  int matrix1[3][3] = { {1,2,3}, {1,1,3},{1,2,3} };
+  int matrix1[3][3] = { {1,2,1}, {1,1,1},{1,2,1} };
 
   cout << "\nmatrix1:\n";
   PrintMatrix(matrix1, 3, 3);
