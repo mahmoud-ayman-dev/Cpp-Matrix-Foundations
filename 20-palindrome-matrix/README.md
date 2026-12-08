@@ -12,15 +12,15 @@ Print a 3x3 matrix, find its maximum and minimum values, and check whether each 
 ## Sample output
 ```
 matrix1:
-     1     2     3
-     1     1     3
-     1     2     3
+     1     2     1
+     1     1     1
+     1     2     1
 
-max number is: 3
+max number is: 2
 
 min number is: 1
 
-is not palindrome
+is palindrome
 ```
 
 ## Run
